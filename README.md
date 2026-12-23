@@ -1,21 +1,39 @@
-# Hi, I'm Rendezvous
+# Hi, I’m Rendezvous👋
 
-Front-end developer and UI/UX designer. Fourth-year IT student at USTP in Cagayan de Oro.
+### UI/UX Designer · Creative Technologist · IT Student
 
-I design and build web and mobile apps, from finding out what people need to screens that work.
+**[Portfolio](https://dzvou.vercel.app)** | **[LinkedIn](https://linkedin.com/in/joeremyong2003)**
 
-**[Portfolio](https://dzvou.vercel.app)** · **[LinkedIn](https://linkedin.com/in/joeremyong2003)**
+I bridge the gap between human needs and technical logic.
 
-## Projects
-| Project | What it is | Built with |
-|---|---|---|
-| [PESO-Link MisOr](https://github.com/rrendezvous/pesolink) | Employment app and admin website, capstone. I led the team of four. | React Native, Node.js, MySQL, OCR |
-| [QuicKita](https://github.com/rrendezvous/qk) | Local gig and short-term job platform | React, PHP, MySQL |
-| [Student Records](https://github.com/rrendezvous/studrec) | Records app with a REST API, group project | Node.js, Express, MySQL |
-| [NihoNotes](https://github.com/rrendezvous/jp) | Japanese study app | JavaScript, Tailwind CSS |
+I’m an IT student and UI/UX designer who enjoys understanding users, collaborating with people, and turning ideas into practical, buildable solutions. My work sits at the intersection of UX research, system analysis, and user-centered design, where I focus on making things clear, usable, and technically sound.
 
-## Tools
-**Design:** Figma, user research, wireframes, prototypes, usability testing  
-**Code:** HTML, CSS, JavaScript, TypeScript, React, React Native, Node.js, Express, PHP, Laravel, MySQL
+With a background in front-end development and databases, I like designing with real-world constraints in mind and working closely with both designers and developers. I was part of the USTP Future Summit: Unite. Innovate. Grow. Network. Inspire. Transform. Engage. (U-IGNITE) 2025 with a Reverse Pitching on Research and Innovation winning team as the System Analyst and UI/UX Designer, which reinforced my interest in thoughtful problem-solving and collaboration.
 
-Looking for full-time front-end or UI/UX work; open to internship or part-time roles.
+---
+
+## 🧠 What I enjoy working on
+- UI/UX design and UX research  
+- Analyzing systems and defining clear flows  
+- Front-end development for web and mobile  
+- Designing solutions that make sense for both users and developers  
+
+---
+
+## 🛠 Tech & Tools I’m comfortable with
+**Design & Research:** Figma, wireframing, prototyping, usability testing  
+**Frontend:** HTML, CSS, JavaScript, TypeScript, React, React Native  
+**Backend & Databases:** Node.js, Express, PHP, Laravel, MySQL  
+**Other:** System analysis, documentation, teamwork and collaboration  
+
+---
+
+## 🌱 Currently
+- Learning and refining my design process through hands-on projects  
+- Exploring better ways to connect UX decisions with system logic  
+- Picking up new skills through workshops, courses, and curiosity  
+
+---
+
+## 📫 Let’s connect
+If you’re into UI/UX, systems thinking, or building things that feel both useful and thoughtful, feel free to explore my repos or say hi.
