@@ -1,43 +1,21 @@
-# 🎨 Rendezvous - Personal Web Portfolio
+# Hi, I'm Rendezvous
 
-My personal portfolio: projects in web and mobile development and UI/UX design.
+Front-end developer and UI/UX designer. Fourth-year IT student at USTP in Cagayan de Oro.
 
-## 🚀 Live Preview
-This site is live at: https://dzvou.vercel.app
-Github: https://github.com/rrendezvous/2port
+I design and build web and mobile apps, from finding out what people need to screens that work.
 
-## 📁 Project Structure
-```plaintext
-index.html        Home page
-projects.html     All projects
-projects/         One page per project
-assets/css/       styles.css (global), details.css (project pages)
-assets/js/        theme.js (all pages), main.js (home page)
-assets/images/    Images (unused/ holds ones no page shows)
-vercel.json       Redirects from the old page addresses
-```
+**[Portfolio](https://dzvou.vercel.app)** · **[LinkedIn](https://linkedin.com/in/joeremyong2003)**
 
-## 🌟 Features
-- 💻 Fully responsive layout (mobile + desktop)
-- 🔗 Smooth in-page navigation with sidebar
-- 📂 Project showcase with tech stack highlights
-- 🌐 Font Awesome icons for visual polish
-- 💬 Built-in contact form layout
+## Projects
+| Project | What it is | Built with |
+|---|---|---|
+| [PESO-Link MisOr](https://github.com/rrendezvous/pesolink) | Employment app and admin website, capstone. I led the team of four. | React Native, Node.js, MySQL, OCR |
+| [QuicKita](https://github.com/rrendezvous/qk) | Local gig and short-term job platform | React, PHP, MySQL |
+| [Student Records](https://github.com/rrendezvous/studrec) | Records app with a REST API, group project | Node.js, Express, MySQL |
+| [NihoNotes](https://github.com/rrendezvous/jp) | Japanese study app | JavaScript, Tailwind CSS |
 
-## 🛠️ Built With
-- HTML5 & CSS3
-- JavaScript
-- Font Awesome 6
+## Tools
+**Design:** Figma, user research, wireframes, prototypes, usability testing  
+**Code:** HTML, CSS, JavaScript, TypeScript, React, React Native, Node.js, Express, PHP, Laravel, MySQL
 
-## 🙋‍♀️ About Me
-I'm Joeremy Christie B. Ong (**Rendezvous**), a front-end developer and UI/UX designer and a fourth-year IT student at USTP.
-
-## 📫 Contact
-- **Email**: joeremychrst@gmail.com
-- **Phone**: +63 917 770 4782
-- **Location**: Cagayan de Oro City, Philippines
-- **Links**: [Facebook](https://www.facebook.com/joeremychristie.ong) | [Instagram](https://www.instagram.com/rrendzvou) | [LinkedIn](https://ph.linkedin.com/in/joeremyong2003) | [TryHackMe](https://tryhackme.com/p/seisshun) 
-
----
-
-© 2026 Rendezvous. All rights reserved.
+Looking for full-time front-end or UI/UX work; open to internship or part-time roles.
