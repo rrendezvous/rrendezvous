@@ -1,51 +1,43 @@
-<!--
-**rrendezvous/rrendezvous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🎨 Rendezvous - Personal Web Portfolio
 
-Here are some ideas to get you started:
+My personal portfolio: projects in web and mobile development and UI/UX design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Hi, I’m Rendezvous👋
+## 🚀 Live Preview
+This site is live at: https://dzvou.vercel.app
+Github: https://github.com/rrendezvous/2port
 
-### UI/UX Designer · Creative Technologist · IT Student
+## 📁 Project Structure
+```plaintext
+index.html        Home page
+projects.html     All projects
+projects/         One page per project
+assets/css/       styles.css (global), details.css (project pages)
+assets/js/        theme.js (all pages), main.js (home page)
+assets/images/    Images (unused/ holds ones no page shows)
+vercel.json       Redirects from the old page addresses
+```
 
-I bridge the gap between human needs and technical logic.
+## 🌟 Features
+- 💻 Fully responsive layout (mobile + desktop)
+- 🔗 Smooth in-page navigation with sidebar
+- 📂 Project showcase with tech stack highlights
+- 🌐 Font Awesome icons for visual polish
+- 💬 Built-in contact form layout
 
-I’m an IT student and UI/UX designer who enjoys understanding users, collaborating with people, and turning ideas into practical, buildable solutions. My work sits at the intersection of UX research, system analysis, and user-centered design, where I focus on making things clear, usable, and technically sound.
+## 🛠️ Built With
+- HTML5 & CSS3
+- JavaScript
+- Font Awesome 6
 
-With a background in front-end development and databases, I like designing with real-world constraints in mind and working closely with both designers and developers. I was part of the USTP Future Summit: Unite. Innovate. Grow. Network. Inspire. Transform. Engage. (U-IGNITE) 2025 with a Reverse Pitching on Research and Innovation winning team as the System Analyst and UI/UX Designer, which reinforced my interest in thoughtful problem-solving and collaboration.
+## 🙋‍♀️ About Me
+I'm Joeremy Christie B. Ong (**Rendezvous**), a front-end developer and UI/UX designer and a fourth-year IT student at USTP.
 
----
-
-## 🧠 What I enjoy working on
-- UI/UX design and UX research  
-- Analyzing systems and defining clear flows  
-- Front-end development for web and mobile  
-- Designing solutions that make sense for both users and developers  
-
----
-
-## 🛠 Tech & Tools I’m comfortable with
-**Design & Research:** Figma, wireframing, prototyping, usability testing  
-**Frontend:** HTML, CSS, JavaScript, React, React Native  
-**Backend & Databases:** PHP, Laravel, MySQL, MongoDB  
-**Other:** System analysis, documentation, teamwork and collaboration  
-
----
-
-## 🌱 Currently
-- Learning and refining my design process through hands-on projects  
-- Exploring better ways to connect UX decisions with system logic  
-- Picking up new skills through workshops, courses, and curiosity  
+## 📫 Contact
+- **Email**: joeremychrst@gmail.com
+- **Phone**: +63 917 770 4782
+- **Location**: Cagayan de Oro City, Philippines
+- **Links**: [Facebook](https://www.facebook.com/joeremychristie.ong) | [Instagram](https://www.instagram.com/rrendzvou) | [LinkedIn](https://ph.linkedin.com/in/joeremyong2003) | [TryHackMe](https://tryhackme.com/p/seisshun) 
 
 ---
 
-## 📫 Let’s connect
-If you’re into UI/UX, systems thinking, or building things that feel both useful and thoughtful, feel free to explore my repos or say hi.
+© 2026 Rendezvous. All rights reserved.
