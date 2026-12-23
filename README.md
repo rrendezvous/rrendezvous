@@ -23,7 +23,7 @@ With a background in front-end development and databases, I like designing with 
 ## 🛠 Tech & Tools I’m comfortable with
 **Design & Research:** Figma, wireframing, prototyping, usability testing  
 **Frontend:** HTML, CSS, JavaScript, TypeScript, React, React Native  
-**Backend & Databases:** Node.js, Express, PHP, Laravel, MySQL  
+**Backend & Databases:** Node.js, Express, PHP, Laravel, MySQL, MongoDB  
 **Other:** System analysis, documentation, teamwork and collaboration  
 
 ---
@@ -37,3 +37,5 @@ With a background in front-end development and databases, I like designing with 
 
 ## 📫 Let’s connect
 If you’re into UI/UX, systems thinking, or building things that feel both useful and thoughtful, feel free to explore my repos or say hi.
+
+I’m currently seeking an internship (OJT) in web or software development, and I’m also open to opportunities in software QA, UI/UX design, and systems analysis.
